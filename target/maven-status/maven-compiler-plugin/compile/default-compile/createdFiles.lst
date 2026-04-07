@@ -1,0 +1,7 @@
+com\demo\repository\CollectInfoPreOrderRepositoryV2.class
+com\demo\service\DemoService.class
+com\demo\HibernateDemoApplication.class
+com\demo\entity\CollectInfoPreOrder.class
+com\demo\entity\CollectInfoPreOrder$CollectInfoPreOrderBuilder.class
+com\demo\repository\CollectInfoPreOrderRepository.class
+com\demo\runner\DemoRunner.class
